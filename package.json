@@ -1,7 +1,7 @@
 {
   "name": "popup-book-video",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "立体书风格竖屏动画（抖音 9:16）：约束越多，作品越能脱颖而出。Remotion 实现。",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -24,8 +24,10 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "render": "remotion render PopupBook out/popup-book-douyin.mp4 --codec=h264 --crf=18 --audio-bitrate=192k",
+    "stills": "node scripts/stills.mjs out/stills 20 240 470 720 960 1250 1520 1640",
+    "fonts": "node scripts/fetch-fonts.mjs",
     "build": "remotion bundle",
-    "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },
   "allowScripts": {
